@@ -1,0 +1,18 @@
+2026-01-09 17:50:12 [restartedMain] INFO  c.r.bookbackend.customerServiceBackendApplication - Starting customerServiceBackendApplication using Java 21.0.4 with PID 6312 (D:\IdeaProject\review\customer-service-backend\target\classes started by LENOVO in D:\IdeaProject\review\customer-service-backend)
+2026-01-09 17:50:12 [restartedMain] INFO  c.r.bookbackend.customerServiceBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-09 17:50:12 [restartedMain] INFO  o.s.b.d.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-09 17:50:12 [restartedMain] INFO  o.s.b.d.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-09 17:50:13 [restartedMain] DEBUG o.m.s.boot.autoconfigure.MybatisAutoConfiguration - Searching for mappers annotated with @Mapper
+2026-01-09 17:50:13 [restartedMain] DEBUG o.m.s.boot.autoconfigure.MybatisAutoConfiguration - Using auto-configuration base package 'com.review.bookbackend'
+2026-01-09 17:50:13 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-01-09 17:50:13 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-01-09 17:50:13 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2026-01-09 17:50:13 [restartedMain] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.review.bookbackend]' package. Please check your configuration.
+2026-01-09 17:50:14 [restartedMain] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-01-09 17:50:14 [restartedMain] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-09 17:50:14 [restartedMain] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2026-01-09 17:50:14 [restartedMain] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2192 ms
+2026-01-09 17:50:15 [restartedMain] DEBUG o.m.s.boot.autoconfigure.MybatisAutoConfiguration - Not found configuration for registering mapper bean using @MapperScan, MapperFactoryBean and MapperScannerConfigurer.
+2026-01-09 17:50:15 [restartedMain] DEBUG org.mybatis.spring.SqlSessionFactoryBean - Property 'mapperLocations' was not specified.
+2026-01-09 17:50:16 [restartedMain] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2026-01-09 17:50:16 [restartedMain] INFO  c.r.bookbackend.customerServiceBackendApplication - Started customerServiceBackendApplication in 4.734 seconds (process running for 5.446)
